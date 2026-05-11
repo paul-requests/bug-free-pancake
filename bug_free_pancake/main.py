@@ -1,2 +1,2 @@
 def hello() -> str:
-    return "This is a dummy function"
+    return "This is my not-so-malicious fork! 🖖"
